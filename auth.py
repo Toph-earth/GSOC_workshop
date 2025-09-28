@@ -1,0 +1,1 @@
+print("Hello World! This is python on VS Code on auth file")
